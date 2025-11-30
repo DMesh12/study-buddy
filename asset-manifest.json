@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/study-buddy/static/css/main.962cd3ba.css",
+    "main.js": "/study-buddy/static/js/main.2cb624c0.js",
+    "static/js/453.06af61c8.chunk.js": "/study-buddy/static/js/453.06af61c8.chunk.js",
+    "index.html": "/study-buddy/index.html",
+    "main.962cd3ba.css.map": "/study-buddy/static/css/main.962cd3ba.css.map",
+    "main.2cb624c0.js.map": "/study-buddy/static/js/main.2cb624c0.js.map",
+    "453.06af61c8.chunk.js.map": "/study-buddy/static/js/453.06af61c8.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.962cd3ba.css",
+    "static/js/main.2cb624c0.js"
+  ]
+}
